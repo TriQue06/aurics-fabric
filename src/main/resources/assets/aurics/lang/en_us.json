@@ -1,0 +1,8 @@
+{
+  "item.aurics.ancient_overlay_armor_trim_smithing_template": "Ancient Overlay Armor Trim Smithing Template",
+  "item.aurics.ancient_overlay_armor_trim_smithing_template.applies_to": "Armor",
+  "item.aurics.ancient_overlay_armor_trim_smithing_template.ingredients": "Ancient Alloy",
+  "item.aurics.ancient_overlay_armor_trim_smithing_template.base_slot_description": "Add armor piece",
+  "item.aurics.ancient_overlay_armor_trim_smithing_template.additions_slot_description": "Add Ancient Alloy",
+  "trim_pattern.aurics.ancient_overlay": "Ancient Overlay Trim"
+}

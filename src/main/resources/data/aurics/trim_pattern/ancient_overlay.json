@@ -1,0 +1,7 @@
+{
+  "asset_id": "aurics:ancient_overlay",
+  "description": {
+    "translate": "trim_pattern.aurics.ancient_overlay"
+  },
+  "template_item": "aurics:ancient_overlay_armor_trim_smithing_template"
+}

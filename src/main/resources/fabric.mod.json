@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "aurics",
+	"version": "${version}",
+	"name": "Aurics",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"TriQue"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT Licence",
+	"icon": "assets/aurics/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.trique.aurics.Aurics"
+		],
+		"fabric-datagen": [
+			"net.trique.aurics.AuricsDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
